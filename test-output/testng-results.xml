@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-07T12:36:59 IST" name="Default suite" finished-at="2026-02-07T12:37:13 IST" duration-ms="13794">
+    <groups>
+    </groups>
+    <test started-at="2026-02-07T12:36:59 IST" name="Default test" finished-at="2026-02-07T12:37:13 IST" duration-ms="13794">
+      <class name="com.LearnFramework.TestCases.LoginOrangeHRM">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.LearnFramework.TestCases.LoginOrangeHRM@60db1c0e]" started-at="2026-02-07T12:36:57 IST" name="setUp" finished-at="2026-02-07T12:36:59 IST" duration-ms="2226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="BrowserTest()[pri:0, instance:com.LearnFramework.TestCases.LoginOrangeHRM@60db1c0e]" started-at="2026-02-07T12:36:59 IST" name="BrowserTest" finished-at="2026-02-07T12:37:10 IST" duration-ms="11156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BrowserTest -->
+        <test-method signature="loginApp()[pri:0, instance:com.LearnFramework.TestCases.LoginOrangeHRM@60db1c0e]" started-at="2026-02-07T12:37:10 IST" name="loginApp" finished-at="2026-02-07T12:37:11 IST" duration-ms="973" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginApp -->
+        <test-method is-config="true" signature="tearDownMethod(org.testng.ITestResult)[pri:0, instance:com.LearnFramework.TestCases.LoginOrangeHRM@60db1c0e]" started-at="2026-02-07T12:37:11 IST" name="tearDownMethod" finished-at="2026-02-07T12:37:12 IST" duration-ms="177" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginApp status=SUCCESS method=LoginOrangeHRM.loginApp()[pri:0, instance:com.LearnFramework.TestCases.LoginOrangeHRM@60db1c0e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownMethod -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.LearnFramework.TestCases.LoginOrangeHRM@60db1c0e]" started-at="2026-02-07T12:37:12 IST" name="teardown" finished-at="2026-02-07T12:37:13 IST" duration-ms="896" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.LearnFramework.TestCases.LoginOrangeHRM -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
